@@ -4,6 +4,7 @@ Welcome to the Temporary wiki!
   <meta name="Meta Challenge" content="blackbox://meta">
   <!-- ⬛️ META CHALLENGE-->
 
+blackbox://meta
 
 <!-- ⬛️ META CHALLENGE-->
   <meta name="Meta Challenge" content="blackbox://lock">
